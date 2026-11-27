@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "konverter-pro": {
+      "type": "http",
+      "url": "https://konverter-pro.de/api/v1/mcp"
+    }
+  }
+}

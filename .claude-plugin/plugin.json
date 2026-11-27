@@ -1,0 +1,23 @@
+{
+  "name": "konverter-pro",
+  "version": "1.0.0",
+  "description": "Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Hosted MCP server.",
+  "author": {
+    "name": "Konverter Pro",
+    "email": "support@konverter-pro.de",
+    "url": "https://konverter-pro.de"
+  },
+  "homepage": "https://konverter-pro.de",
+  "repository": "https://github.com/lamcearber-spec/konverter-pro-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "datev",
+    "lexware",
+    "mt940",
+    "accounting",
+    "bank-statements",
+    "germany",
+    "bookkeeping"
+  ]
+}

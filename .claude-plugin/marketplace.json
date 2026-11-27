@@ -1,0 +1,15 @@
+{
+  "name": "konverter-pro",
+  "description": "Konverter Pro: German bank statements and payment reports to DATEV, Lexware or MT940.",
+  "owner": {
+    "name": "Konverter Pro",
+    "email": "support@konverter-pro.de"
+  },
+  "plugins": [
+    {
+      "name": "konverter-pro",
+      "source": "./",
+      "description": "Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Hosted MCP server."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.konverter-pro/konverter-pro",
+  "description": "German bank statements, PayPal, SumUp and Stripe reports to verified DATEV, Lexware or MT940",
+  "title": "Konverter Pro",
+  "version": "1.0.0",
+  "websiteUrl": "https://konverter-pro.de",
+  "icons": [
+    {
+      "src": "https://konverter-pro.de/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://konverter-pro.de/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://konverter-pro.de/api/v1/mcp",
+      "headers": [
+        {
+          "description": "Optional: Bearer kp_live_... API key of a Konverter Pro account (Einstellungen > API & KI-Agenten). Without it, each job is paid per job.",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}
